@@ -1,5 +1,22 @@
 [
  {
+  "id": "074d6595",
+  "date": "2026-11-30",
+  "title": "Unsupervised Phenotyping to Stratify Surgical Outcomes in Obstructive Sleep Apnea",
+  "authors": "Kim D, Lee SJ, Rha MS, Cho HJ.",
+  "journal": "Otolaryngology-Head and Neck Surgery",
+  "year": "2026",
+  "doi": "10.1002/ohn.70165",
+  "pmid": "",
+  "blurb": "Researchers at Yonsei University used unsupervised machine-learning clustering to sort 214 adults who had multilevel airway surgery for obstructive sleep apnea into three patient types. Older, leaner patients with relatively more respiratory effort-related arousals had significantly smaller drops in the apnea-hypopnea index and oxygen desaturation index, although they also started with milder disease. The findings add nuance to surgical counseling but are worth watching rather than acting on until the groups are validated with defined response rates.",
+  "audio": "https://op3.dev/e,pg=a8f632d4-b280-5622-8f4e-25f719757a04/rnordxx1.github.io/osa-paper-podcast/episodes/2026-11-30-Unsupervised-Phenotyping-to-Stratify-Surgical-Outcomes-in.mp3",
+  "bytes": 4838135,
+  "duration": 805,
+  "minutes": 13,
+  "page": "https://rnordxx1.github.io/osa-paper-podcast/#ep-074d6595",
+  "guid": "osa-paper-podcast-074d6595"
+ },
+ {
   "id": "f7c23155",
   "date": "2026-11-29",
   "title": "Irreversible Electroporation for Tonsillar Ablation in Adults",
