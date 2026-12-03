@@ -7,7 +7,7 @@
     <atom:link href="https://rnordxx1.github.io/osa-paper-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#169; 2026 Ryan Nord, MD</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 04:40:52 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:45:02 -0500</lastBuildDate>
     <description>Every day, one new paper on obstructive sleep apnea surgery: hypoglossal nerve stimulation, palate surgery including barbed reposition pharyngoplasty, tongue base, skeletal and nasal procedures, patient selection and comparators. Every episode summarizes the paper, walks through it as a teaching round, places it against a 440-paper evidence library, and ends with whether it should change practice.
 
 Episodes are written and narrated by an AI system working from the full text of each paper and the host's curated library of digests, under rules set by the host. They are reviewed for teaching, not for patient care. Nothing here is medical advice.
@@ -30,6 +30,44 @@ Produced by Ryan Nord, MD (VCU Health). Disclosures: consultant to AvivoMed; pre
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Immediate Resumption of Positive Airway Pressure Following Sinus Surgery - A Prospective Controlled Multicenter Study</title>
+      <itunes:title>Immediate Resumption of Positive Airway Pressure Following Sinus Surgery - A Prospective Controlled Multicenter Study</itunes:title>
+      <description>The take-home point is about counseling. Say a PAP user with O-S-A is scheduled for bilateral FESS, with or without septoplasty or turbinate reduction. This paper supports telling them they can usually restart PAP on the night of surgery or the next day. That question reaches sleep surgeons too, from patients still using CPAP who also need sinus surgery.
+
+Here's the line to give patients, and it's the headline one more time. In this study, forty-nine people put their mask back on within a day, and none of them had a PAP-related complication. After adjustment, their healing, symptom and nosebleed scores were not statistically different from patients without a diagnosis of sleep apnea. Be honest about the caution too. Before adjustment, healing at the first visit looked slightly worse, and the study can't rule out a meaningful early difference. By the second visit, the healing scores were not significantly different.
+
+Keep the scope as tight as the study. These patients had no skull base defect, no Draf three and no sphenoid drillout, and no Doyle splints were used. They were also adherent users who attested to a demanding target, so the result may not carry to patients who use PAP only part of the night.
+
+Because adherence here was self-reported, the guideline advice applies: check the machine's usage data after PAP restarts rather than relying on recall. That tells you whether the early restart is actually happening.
+
+What would strengthen confidence? A trial that randomizes PAP users to early or delayed restart, with machine downloads, nosebleed event counts and follow-up beyond a month. Until then, this paper gives surgeons reasonable grounds to reconsider holding PAP for weeks after routine sinus surgery, while explaining the early caution honestly.
+
+What's your one takeaway from this paper?
+
+Paper: Choby G, Mattos JL, O'Brien EK, Lal D, Marino MJ, Payne S, Pinheiro-Neto CN, Rowan NR, Tang A, Wang EW, Stokken J. Immediate Resumption of Positive Airway Pressure Following Sinus Surgery: A Prospective Controlled Multicenter Study. *Otolaryngology–Head and Neck Surgery*. 2026;00(00):1–7. doi:10.1002/ohn.70496
+https://doi.org/10.1002/ohn.70496</description>
+      <content:encoded><![CDATA[<p>The take-home point is about counseling. Say a PAP user with O-S-A is scheduled for bilateral FESS, with or without septoplasty or turbinate reduction. This paper supports telling them they can usually restart PAP on the night of surgery or the next day. That question reaches sleep surgeons too, from patients still using CPAP who also need sinus surgery.</p><p>Here&#x27;s the line to give patients, and it&#x27;s the headline one more time. In this study, forty-nine people put their mask back on within a day, and none of them had a PAP-related complication. After adjustment, their healing, symptom and nosebleed scores were not statistically different from patients without a diagnosis of sleep apnea. Be honest about the caution too. Before adjustment, healing at the first visit looked slightly worse, and the study can&#x27;t rule out a meaningful early difference. By the second visit, the healing scores were not significantly different.</p><p>Keep the scope as tight as the study. These patients had no skull base defect, no Draf three and no sphenoid drillout, and no Doyle splints were used. They were also adherent users who attested to a demanding target, so the result may not carry to patients who use PAP only part of the night.</p><p>Because adherence here was self-reported, the guideline advice applies: check the machine&#x27;s usage data after PAP restarts rather than relying on recall. That tells you whether the early restart is actually happening.</p><p>What would strengthen confidence? A trial that randomizes PAP users to early or delayed restart, with machine downloads, nosebleed event counts and follow-up beyond a month. Until then, this paper gives surgeons reasonable grounds to reconsider holding PAP for weeks after routine sinus surgery, while explaining the early caution honestly.</p><p>What&#x27;s your one takeaway from this paper?</p><p>Paper: Choby G, Mattos JL, O&#x27;Brien EK, Lal D, Marino MJ, Payne S, Pinheiro-Neto CN, Rowan NR, Tang A, Wang EW, Stokken J. Immediate Resumption of Positive Airway Pressure Following Sinus Surgery: A Prospective Controlled Multicenter Study. *Otolaryngology–Head and Neck Surgery*. 2026;00(00):1–7. doi:10.1002/ohn.70496
+https://doi.org/10.1002/ohn.70496</p>]]></content:encoded>
+      <itunes:summary>The take-home point is about counseling. Say a PAP user with O-S-A is scheduled for bilateral FESS, with or without septoplasty or turbinate reduction. This paper supports telling them they can usually restart PAP on the night of surgery or the next day. That question reaches sleep surgeons too, from patients still using CPAP who also need sinus surgery.
+
+Here's the line to give patients, and it's the headline one more time. In this study, forty-nine people put their mask back on within a day, and none of them had a PAP-related complication. After adjustment, their healing, symptom and nosebleed scores were not statistically different from patients without a diagnosis of sleep apnea. Be honest about the caution too. Before adjustment, healing at the first visit looked slightly worse, and the study can't rule out a meaningful early difference. By the second visit, the healing scores were not significantly different.
+
+Keep the scope as tight as the study. These patients had no skull base defect, no Draf three and no sphenoid drillout, and no Doyle splints were used. They were also adherent users who attested to a demanding target, so the result may not carry to patients who use PAP only part of the night.
+
+Because adherence here was self-reported, the guideline advice applies: check the machine's usage data after PAP restarts rather than relying on recall. That tells you whether the early restart is actually happening.
+
+What would strengthen confidence? A trial that randomizes PAP users to early or delayed restart, with machine downloads, nosebleed event counts and follow-up beyond a month. Until then, this paper gives surgeons reasonable grounds to reconsider holding PAP for weeks after routine sinus surgery, while explaining the early caution honestly.
+
+What's your one takeaway from this paper?</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=a8f632d4-b280-5622-8f4e-25f719757a04/rnordxx1.github.io/osa-paper-podcast/episodes/2026-12-03-Immediate-Resumption-of-Positive-Airway-Pressure-Following.mp3" length="4662783" type="audio/mpeg"/>
+      <guid isPermaLink="false">osa-paper-podcast-a2b7450d</guid>
+      <pubDate>Thu, 03 Dec 2026 05:44:52 -0500</pubDate>
+      <itunes:duration>0:12:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Ryan Nord, MD</itunes:author>
+      <link>https://doi.org/10.1002/ohn.70496</link>
+    </item>
     <item>
       <title>Positive Airway Pressure-Associated Epiglottis-Related Obstruction in Adult Men With Obstructive Sleep Apnea</title>
       <itunes:title>Positive Airway Pressure-Associated Epiglottis-Related Obstruction in Adult Men With Obstructive Sleep Apnea</itunes:title>
