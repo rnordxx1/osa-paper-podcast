@@ -7,7 +7,7 @@
     <atom:link href="https://rnordxx1.github.io/osa-paper-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#169; 2026 Ryan Nord, MD</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 04:47:20 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:43:41 -0500</lastBuildDate>
     <description>Every day, one new paper on obstructive sleep apnea surgery: hypoglossal nerve stimulation, palate surgery including barbed reposition pharyngoplasty, tongue base, skeletal and nasal procedures, patient selection and comparators. Every episode summarizes the paper, walks through it as a teaching round, places it against a 440-paper evidence library, and ends with whether it should change practice.
 
 Episodes are written and narrated by an AI system working from the full text of each paper and the host's curated library of digests, under rules set by the host. They are reviewed for teaching, not for patient care. Nothing here is medical advice.
@@ -30,6 +30,52 @@ Produced by Ryan Nord, MD (VCU Health). Disclosures: consultant to AvivoMed; pre
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Irreversible Electroporation for Tonsillar Ablation in Adults</title>
+      <itunes:title>Irreversible Electroporation for Tonsillar Ablation in Adults</itunes:title>
+      <description>The take-home point: this is a technology to watch, not yet a tool for sleep surgery. The decision it touches is whether an adult with sleep apnea and enlarged tonsils could have them ablated in place instead of removed. Outside a trial, not yet.
+
+The headline, once more: zero bleeds in twenty-three patients, a welcome early safety signal rather than a bleeding rate. And these were adults in their mid-thirties on average, with a mean body mass index of about twenty-five and a half, otherwise healthy, and the paper reports no sleep studies. Typical sleep surgery patients are older and heavier, with disease proven on a sleep study. Whether these results carry over to them is unknown.
+
+Dr. Nord performs barbed reposition pharyngoplasty, where the tonsillectomy isn't an add-on. It opens the tonsillar fossa and exposes the palatopharyngeus muscle that the barbed sutures reposition. Ablation leaves the tonsil and its capsule in place, so there's no plane between capsule and muscle, and the palatopharyngeus can't be exposed. Because apoptosis is delayed, little visible change is expected during the procedure either. In Dr. Nord's view, that rules it out for BRP, and makes it essentially a non-starter for any pharyngeal surgery that needs the tonsillar fossa opened.
+
+The more plausible niche is elsewhere. Nine of the twenty-three had sedation with local anesthesia, and the authors report no differences by anesthesia type, though they show no data. The paper doesn't report a fully awake procedure, or what the stimulation feels like. If it proves tolerable awake, it could become an in-office, low-downtime option, much as in-office turbinate reduction is offered beside turbinate surgery in the operating room. For a patient already going to the operating room under general anesthesia, it's unlikely to replace tonsillectomy.
+
+The paper also adds honest counseling material. Some patients will read about a no-bleed tonsil procedure and ask for it. Tell them what's known: no bleeding in twenty-three patients, pain around one out of ten by one week, and tonsils about half their original grade at three months. Then the caveats. In a series that small, the true bleeding risk could still be as high as about fifteen percent. The paper reports no sleep studies. And no one was followed long enough to look for regrowth.
+
+In plain words, here is how it works. Short electrical pulses open permanent pores in the tonsil's cells. Those cells die slowly, by delayed apoptosis, so the tonsil shrinks afterward rather than on the table, with the paper measuring it at three months. Nothing is cut, and the tissue's architecture is largely preserved.
+
+What would move this toward use? A randomized comparison against tonsillectomy or intracapsular tonsillectomy in adults with obstructive sleep apnea and large tonsils, with sleep studies before and after. Published energy settings. And longer follow-up for regrowth. The authors report that multicenter studies are under way, including in children. The paper doesn't say whether any sites are in the United States.
+
+What's your one takeaway from this paper?
+
+Paper: Sarafoleanu C, Tanase I, Pascu MA, Passali D, DeRowe A. Irreversible Electroporation for Tonsillar Ablation in Adults. *Otolaryngology–Head and Neck Surgery*. 2026;175(2):373–378. doi:10.1002/ohn.70276
+https://doi.org/10.1002/ohn.70276</description>
+      <content:encoded><![CDATA[<p>The take-home point: this is a technology to watch, not yet a tool for sleep surgery. The decision it touches is whether an adult with sleep apnea and enlarged tonsils could have them ablated in place instead of removed. Outside a trial, not yet.</p><p>The headline, once more: zero bleeds in twenty-three patients, a welcome early safety signal rather than a bleeding rate. And these were adults in their mid-thirties on average, with a mean body mass index of about twenty-five and a half, otherwise healthy, and the paper reports no sleep studies. Typical sleep surgery patients are older and heavier, with disease proven on a sleep study. Whether these results carry over to them is unknown.</p><p>Dr. Nord performs barbed reposition pharyngoplasty, where the tonsillectomy isn&#x27;t an add-on. It opens the tonsillar fossa and exposes the palatopharyngeus muscle that the barbed sutures reposition. Ablation leaves the tonsil and its capsule in place, so there&#x27;s no plane between capsule and muscle, and the palatopharyngeus can&#x27;t be exposed. Because apoptosis is delayed, little visible change is expected during the procedure either. In Dr. Nord&#x27;s view, that rules it out for BRP, and makes it essentially a non-starter for any pharyngeal surgery that needs the tonsillar fossa opened.</p><p>The more plausible niche is elsewhere. Nine of the twenty-three had sedation with local anesthesia, and the authors report no differences by anesthesia type, though they show no data. The paper doesn&#x27;t report a fully awake procedure, or what the stimulation feels like. If it proves tolerable awake, it could become an in-office, low-downtime option, much as in-office turbinate reduction is offered beside turbinate surgery in the operating room. For a patient already going to the operating room under general anesthesia, it&#x27;s unlikely to replace tonsillectomy.</p><p>The paper also adds honest counseling material. Some patients will read about a no-bleed tonsil procedure and ask for it. Tell them what&#x27;s known: no bleeding in twenty-three patients, pain around one out of ten by one week, and tonsils about half their original grade at three months. Then the caveats. In a series that small, the true bleeding risk could still be as high as about fifteen percent. The paper reports no sleep studies. And no one was followed long enough to look for regrowth.</p><p>In plain words, here is how it works. Short electrical pulses open permanent pores in the tonsil&#x27;s cells. Those cells die slowly, by delayed apoptosis, so the tonsil shrinks afterward rather than on the table, with the paper measuring it at three months. Nothing is cut, and the tissue&#x27;s architecture is largely preserved.</p><p>What would move this toward use? A randomized comparison against tonsillectomy or intracapsular tonsillectomy in adults with obstructive sleep apnea and large tonsils, with sleep studies before and after. Published energy settings. And longer follow-up for regrowth. The authors report that multicenter studies are under way, including in children. The paper doesn&#x27;t say whether any sites are in the United States.</p><p>What&#x27;s your one takeaway from this paper?</p><p>Paper: Sarafoleanu C, Tanase I, Pascu MA, Passali D, DeRowe A. Irreversible Electroporation for Tonsillar Ablation in Adults. *Otolaryngology–Head and Neck Surgery*. 2026;175(2):373–378. doi:10.1002/ohn.70276
+https://doi.org/10.1002/ohn.70276</p>]]></content:encoded>
+      <itunes:summary>The take-home point: this is a technology to watch, not yet a tool for sleep surgery. The decision it touches is whether an adult with sleep apnea and enlarged tonsils could have them ablated in place instead of removed. Outside a trial, not yet.
+
+The headline, once more: zero bleeds in twenty-three patients, a welcome early safety signal rather than a bleeding rate. And these were adults in their mid-thirties on average, with a mean body mass index of about twenty-five and a half, otherwise healthy, and the paper reports no sleep studies. Typical sleep surgery patients are older and heavier, with disease proven on a sleep study. Whether these results carry over to them is unknown.
+
+Dr. Nord performs barbed reposition pharyngoplasty, where the tonsillectomy isn't an add-on. It opens the tonsillar fossa and exposes the palatopharyngeus muscle that the barbed sutures reposition. Ablation leaves the tonsil and its capsule in place, so there's no plane between capsule and muscle, and the palatopharyngeus can't be exposed. Because apoptosis is delayed, little visible change is expected during the procedure either. In Dr. Nord's view, that rules it out for BRP, and makes it essentially a non-starter for any pharyngeal surgery that needs the tonsillar fossa opened.
+
+The more plausible niche is elsewhere. Nine of the twenty-three had sedation with local anesthesia, and the authors report no differences by anesthesia type, though they show no data. The paper doesn't report a fully awake procedure, or what the stimulation feels like. If it proves tolerable awake, it could become an in-office, low-downtime option, much as in-office turbinate reduction is offered beside turbinate surgery in the operating room. For a patient already going to the operating room under general anesthesia, it's unlikely to replace tonsillectomy.
+
+The paper also adds honest counseling material. Some patients will read about a no-bleed tonsil procedure and ask for it. Tell them what's known: no bleeding in twenty-three patients, pain around one out of ten by one week, and tonsils about half their original grade at three months. Then the caveats. In a series that small, the true bleeding risk could still be as high as about fifteen percent. The paper reports no sleep studies. And no one was followed long enough to look for regrowth.
+
+In plain words, here is how it works. Short electrical pulses open permanent pores in the tonsil's cells. Those cells die slowly, by delayed apoptosis, so the tonsil shrinks afterward rather than on the table, with the paper measuring it at three months. Nothing is cut, and the tissue's architecture is largely preserved.
+
+What would move this toward use? A randomized comparison against tonsillectomy or intracapsular tonsillectomy in adults with obstructive sleep apnea and large tonsils, with sleep studies before and after. Published energy settings. And longer follow-up for regrowth. The authors report that multicenter studies are under way, including in children. The paper doesn't say whether any sites are in the United States.
+
+What's your one takeaway from this paper?</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=a8f632d4-b280-5622-8f4e-25f719757a04/rnordxx1.github.io/osa-paper-podcast/episodes/2026-12-07-Irreversible-Electroporation-for-Tonsillar-Ablation-in-Adults.mp3" length="4845211" type="audio/mpeg"/>
+      <guid isPermaLink="false">osa-paper-podcast-f7c23155</guid>
+      <pubDate>Mon, 07 Dec 2026 09:43:33 -0500</pubDate>
+      <itunes:duration>0:13:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Ryan Nord, MD</itunes:author>
+      <link>https://doi.org/10.1002/ohn.70276</link>
+    </item>
     <item>
       <title>Effect of Preoperative Ultrasound-Guided Stellate Ganglion Block on the Quality of Early Postoperative Recovery After Uvulopalatopharyngoplasty - A Randomized, Double-Blind, Controlled Trial</title>
       <itunes:title>Effect of Preoperative Ultrasound-Guided Stellate Ganglion Block on the Quality of Early Postoperative Recovery After Uvulopalatopharyngoplasty - A Randomized, Double-Blind, Controlled Trial</itunes:title>
@@ -377,44 +423,6 @@ What's your one takeaway from this paper?</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:author>Ryan Nord, MD</itunes:author>
       <link>https://doi.org/10.1002/ohn.70165</link>
-    </item>
-    <item>
-      <title>Irreversible Electroporation for Tonsillar Ablation in Adults</title>
-      <itunes:title>Irreversible Electroporation for Tonsillar Ablation in Adults</itunes:title>
-      <description>The take-home point: this is a technology to watch, not yet a tool for sleep surgery. The decision it touches is whether an adult with sleep apnea and enlarged tonsils could have the tonsils ablated in place instead of removed. That could be on its own, or as the tonsil step in a palate operation. Outside a trial, not yet.
-
-Start with how far the findings carry. These patients were in their mid-thirties on average, with a body mass index in the mid-twenties. Their average Brodsky grade was about two and a half, and the paper reports no sleep study. Typical sleep surgery patients are older and heavier, with disease proven on a sleep study. Whether the same pain, bleeding and shrinkage results hold in them is unknown.
-
-Then think about technique. Dr. Nord performs barbed reposition pharyngoplasty, and in that operation the tonsillectomy isn't an add-on. It opens the tonsillar fossa and exposes the palatopharyngeus muscle that the barbed sutures reposition. An ablation that leaves the tonsil in place leaves no dissection plane. Whether a surgeon could still anchor the sutures, or whether the risk of suture extrusion would change, is untested.
-
-What the paper does add is honest counseling material. Some patients will read about a no-bleed tonsil procedure and ask for it. You can tell them what's known: zero bleeds in twenty-three patients. Pain was around one out of ten by one week. And the tonsils were about half their original grade at three months. Then give the caveats in plain words. In a series that small, the true bleeding risk could still be as high as about fifteen percent. No one had a sleep study, so we don't know whether these patients had sleep apnea. And no one was followed long enough to look for regrowth.
-
-What would move this toward use? First, a randomized comparison against tonsillectomy or intracapsular tonsillectomy, in adults with obstructive sleep apnea and large tonsils, with sleep studies before and after. Second, published energy settings. Third, longer follow-up to look for regrowth. And for BRP surgeons, evidence that the palatopharyngeus can still be exposed and repositioned. The authors report that multicenter studies are under way, including in children.
-
-What's your one takeaway from this paper?
-
-Paper: Sarafoleanu C, Tanase I, Pascu MA, Passali D, DeRowe A. Irreversible Electroporation for Tonsillar Ablation in Adults. *Otolaryngology–Head and Neck Surgery*. 2026;175(2):373–378. doi:10.1002/ohn.70276
-https://doi.org/10.1002/ohn.70276</description>
-      <content:encoded><![CDATA[<p>The take-home point: this is a technology to watch, not yet a tool for sleep surgery. The decision it touches is whether an adult with sleep apnea and enlarged tonsils could have the tonsils ablated in place instead of removed. That could be on its own, or as the tonsil step in a palate operation. Outside a trial, not yet.</p><p>Start with how far the findings carry. These patients were in their mid-thirties on average, with a body mass index in the mid-twenties. Their average Brodsky grade was about two and a half, and the paper reports no sleep study. Typical sleep surgery patients are older and heavier, with disease proven on a sleep study. Whether the same pain, bleeding and shrinkage results hold in them is unknown.</p><p>Then think about technique. Dr. Nord performs barbed reposition pharyngoplasty, and in that operation the tonsillectomy isn&#x27;t an add-on. It opens the tonsillar fossa and exposes the palatopharyngeus muscle that the barbed sutures reposition. An ablation that leaves the tonsil in place leaves no dissection plane. Whether a surgeon could still anchor the sutures, or whether the risk of suture extrusion would change, is untested.</p><p>What the paper does add is honest counseling material. Some patients will read about a no-bleed tonsil procedure and ask for it. You can tell them what&#x27;s known: zero bleeds in twenty-three patients. Pain was around one out of ten by one week. And the tonsils were about half their original grade at three months. Then give the caveats in plain words. In a series that small, the true bleeding risk could still be as high as about fifteen percent. No one had a sleep study, so we don&#x27;t know whether these patients had sleep apnea. And no one was followed long enough to look for regrowth.</p><p>What would move this toward use? First, a randomized comparison against tonsillectomy or intracapsular tonsillectomy, in adults with obstructive sleep apnea and large tonsils, with sleep studies before and after. Second, published energy settings. Third, longer follow-up to look for regrowth. And for BRP surgeons, evidence that the palatopharyngeus can still be exposed and repositioned. The authors report that multicenter studies are under way, including in children.</p><p>What&#x27;s your one takeaway from this paper?</p><p>Paper: Sarafoleanu C, Tanase I, Pascu MA, Passali D, DeRowe A. Irreversible Electroporation for Tonsillar Ablation in Adults. *Otolaryngology–Head and Neck Surgery*. 2026;175(2):373–378. doi:10.1002/ohn.70276
-https://doi.org/10.1002/ohn.70276</p>]]></content:encoded>
-      <itunes:summary>The take-home point: this is a technology to watch, not yet a tool for sleep surgery. The decision it touches is whether an adult with sleep apnea and enlarged tonsils could have the tonsils ablated in place instead of removed. That could be on its own, or as the tonsil step in a palate operation. Outside a trial, not yet.
-
-Start with how far the findings carry. These patients were in their mid-thirties on average, with a body mass index in the mid-twenties. Their average Brodsky grade was about two and a half, and the paper reports no sleep study. Typical sleep surgery patients are older and heavier, with disease proven on a sleep study. Whether the same pain, bleeding and shrinkage results hold in them is unknown.
-
-Then think about technique. Dr. Nord performs barbed reposition pharyngoplasty, and in that operation the tonsillectomy isn't an add-on. It opens the tonsillar fossa and exposes the palatopharyngeus muscle that the barbed sutures reposition. An ablation that leaves the tonsil in place leaves no dissection plane. Whether a surgeon could still anchor the sutures, or whether the risk of suture extrusion would change, is untested.
-
-What the paper does add is honest counseling material. Some patients will read about a no-bleed tonsil procedure and ask for it. You can tell them what's known: zero bleeds in twenty-three patients. Pain was around one out of ten by one week. And the tonsils were about half their original grade at three months. Then give the caveats in plain words. In a series that small, the true bleeding risk could still be as high as about fifteen percent. No one had a sleep study, so we don't know whether these patients had sleep apnea. And no one was followed long enough to look for regrowth.
-
-What would move this toward use? First, a randomized comparison against tonsillectomy or intracapsular tonsillectomy, in adults with obstructive sleep apnea and large tonsils, with sleep studies before and after. Second, published energy settings. Third, longer follow-up to look for regrowth. And for BRP surgeons, evidence that the palatopharyngeus can still be exposed and repositioned. The authors report that multicenter studies are under way, including in children.
-
-What's your one takeaway from this paper?</itunes:summary>
-      <enclosure url="https://op3.dev/e,pg=a8f632d4-b280-5622-8f4e-25f719757a04/rnordxx1.github.io/osa-paper-podcast/episodes/2026-11-29-Irreversible-Electroporation-for-Tonsillar-Ablation-in-Adults.mp3" length="4918580" type="audio/mpeg"/>
-      <guid isPermaLink="false">osa-paper-podcast-f7c23155</guid>
-      <pubDate>Sun, 29 Nov 2026 05:43:33 -0500</pubDate>
-      <itunes:duration>0:13:38</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:author>Ryan Nord, MD</itunes:author>
-      <link>https://doi.org/10.1002/ohn.70276</link>
     </item>
     <item>
       <title>Risk Factors, Symptom Burden, and Treatment Response in Pediatric REM-Predominant OSA - Evidence From the Childhood Adenotonsillectomy Trial</title>
