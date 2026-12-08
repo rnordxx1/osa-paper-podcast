@@ -7,7 +7,7 @@
     <atom:link href="https://rnordxx1.github.io/osa-paper-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#169; 2026 Ryan Nord, MD</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 09:43:41 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:44:17 -0500</lastBuildDate>
     <description>Every day, one new paper on obstructive sleep apnea surgery: hypoglossal nerve stimulation, palate surgery including barbed reposition pharyngoplasty, tongue base, skeletal and nasal procedures, patient selection and comparators. Every episode summarizes the paper, walks through it as a teaching round, places it against a 440-paper evidence library, and ends with whether it should change practice.
 
 Episodes are written and narrated by an AI system working from the full text of each paper and the host's curated library of digests, under rules set by the host. They are reviewed for teaching, not for patient care. Nothing here is medical advice.
@@ -30,6 +30,52 @@ Produced by Ryan Nord, MD (VCU Health). Disclosures: consultant to AvivoMed; pre
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Impact of Cardiometabolic and Psychiatric Comorbidities on Hypoglossal Nerve Stimulation Outcomes in Obstructive Sleep Apnea - A Systematic Review</title>
+      <itunes:title>Impact of Cardiometabolic and Psychiatric Comorbidities on Hypoglossal Nerve Stimulation Outcomes in Obstructive Sleep Apnea - A Systematic Review</itunes:title>
+      <description>The take-home point is about counseling more than candidacy. This review doesn't move anyone into or out of the implant pathway. What it adds is honest language for the patient who carries these conditions.
+
+Here's the headline one last time. Hypertension went with about five extra events per hour at one year, in one study of 584 patients, and a smaller cohort didn't confirm it. Say that plainly to a hypertensive patient, as a reason for the closer postoperative evaluation the authors suggest, not as a reason to hold back. Don't shade expected success down for diabetes or depression. The data show no consistent effect, though they're thin. And keep blood pressure, glucose and mood treated alongside the implant, as the authors advise.
+
+For an anxious or distressed patient, the authors suggest early adherence support. That rests on one small study, but an early check-in costs little. Insomnia deserves the same attention. In the 2024 Dhanda Patil analysis, a history found insomnia in about one in ten patients, while a questionnaire flagged about six in ten.
+
+The authors also suggest that obesity may matter more than diabetes itself. One figure you can quote to patients comes from the 2025 Evans meta-analysis in Laryngoscope Investigative Otolaryngology. Patients with a body mass index of thirty-two or more had slightly lower odds of success. The odds ratio was zero point eight seven, and its interval crosses one. So it's not statistically significant, but that isn't proof weight doesn't matter. Weight loss and the implant belong together in multimodal treatment of obstructive sleep apnea, not as competing choices.
+
+Remember that all of this comes from earlier hardware. The largest dataset used Inspire II, and there are no published outcomes yet for Inspire V.
+
+What would move this? A prospective study that records actual blood pressures, glucose control and depression severity, adjusts for body mass index and baseline severity, and either reproduces or retires that five-event hypertension signal.
+
+The paper is Gibber's group's systematic review at Montefiore Medical Center, in Sleep and Breathing, 2027.
+
+What's your one takeaway from this paper?
+
+Paper: Ahmed AS, Mosavian R, Shafik J, Sangiuolo K, Sheinin E, Delbourgo Patton C, Gibber MJ. Impact of cardiometabolic and psychiatric comorbidities on hypoglossal nerve stimulation outcomes in obstructive sleep apnea: a systematic review. *Sleep and Breathing*. 2027;31:1. doi:10.1007/s11325-026-03866-x
+https://doi.org/10.1007/s11325-026-03866-x</description>
+      <content:encoded><![CDATA[<p>The take-home point is about counseling more than candidacy. This review doesn&#x27;t move anyone into or out of the implant pathway. What it adds is honest language for the patient who carries these conditions.</p><p>Here&#x27;s the headline one last time. Hypertension went with about five extra events per hour at one year, in one study of 584 patients, and a smaller cohort didn&#x27;t confirm it. Say that plainly to a hypertensive patient, as a reason for the closer postoperative evaluation the authors suggest, not as a reason to hold back. Don&#x27;t shade expected success down for diabetes or depression. The data show no consistent effect, though they&#x27;re thin. And keep blood pressure, glucose and mood treated alongside the implant, as the authors advise.</p><p>For an anxious or distressed patient, the authors suggest early adherence support. That rests on one small study, but an early check-in costs little. Insomnia deserves the same attention. In the 2024 Dhanda Patil analysis, a history found insomnia in about one in ten patients, while a questionnaire flagged about six in ten.</p><p>The authors also suggest that obesity may matter more than diabetes itself. One figure you can quote to patients comes from the 2025 Evans meta-analysis in Laryngoscope Investigative Otolaryngology. Patients with a body mass index of thirty-two or more had slightly lower odds of success. The odds ratio was zero point eight seven, and its interval crosses one. So it&#x27;s not statistically significant, but that isn&#x27;t proof weight doesn&#x27;t matter. Weight loss and the implant belong together in multimodal treatment of obstructive sleep apnea, not as competing choices.</p><p>Remember that all of this comes from earlier hardware. The largest dataset used Inspire II, and there are no published outcomes yet for Inspire V.</p><p>What would move this? A prospective study that records actual blood pressures, glucose control and depression severity, adjusts for body mass index and baseline severity, and either reproduces or retires that five-event hypertension signal.</p><p>The paper is Gibber&#x27;s group&#x27;s systematic review at Montefiore Medical Center, in Sleep and Breathing, 2027.</p><p>What&#x27;s your one takeaway from this paper?</p><p>Paper: Ahmed AS, Mosavian R, Shafik J, Sangiuolo K, Sheinin E, Delbourgo Patton C, Gibber MJ. Impact of cardiometabolic and psychiatric comorbidities on hypoglossal nerve stimulation outcomes in obstructive sleep apnea: a systematic review. *Sleep and Breathing*. 2027;31:1. doi:10.1007/s11325-026-03866-x
+https://doi.org/10.1007/s11325-026-03866-x</p>]]></content:encoded>
+      <itunes:summary>The take-home point is about counseling more than candidacy. This review doesn't move anyone into or out of the implant pathway. What it adds is honest language for the patient who carries these conditions.
+
+Here's the headline one last time. Hypertension went with about five extra events per hour at one year, in one study of 584 patients, and a smaller cohort didn't confirm it. Say that plainly to a hypertensive patient, as a reason for the closer postoperative evaluation the authors suggest, not as a reason to hold back. Don't shade expected success down for diabetes or depression. The data show no consistent effect, though they're thin. And keep blood pressure, glucose and mood treated alongside the implant, as the authors advise.
+
+For an anxious or distressed patient, the authors suggest early adherence support. That rests on one small study, but an early check-in costs little. Insomnia deserves the same attention. In the 2024 Dhanda Patil analysis, a history found insomnia in about one in ten patients, while a questionnaire flagged about six in ten.
+
+The authors also suggest that obesity may matter more than diabetes itself. One figure you can quote to patients comes from the 2025 Evans meta-analysis in Laryngoscope Investigative Otolaryngology. Patients with a body mass index of thirty-two or more had slightly lower odds of success. The odds ratio was zero point eight seven, and its interval crosses one. So it's not statistically significant, but that isn't proof weight doesn't matter. Weight loss and the implant belong together in multimodal treatment of obstructive sleep apnea, not as competing choices.
+
+Remember that all of this comes from earlier hardware. The largest dataset used Inspire II, and there are no published outcomes yet for Inspire V.
+
+What would move this? A prospective study that records actual blood pressures, glucose control and depression severity, adjusts for body mass index and baseline severity, and either reproduces or retires that five-event hypertension signal.
+
+The paper is Gibber's group's systematic review at Montefiore Medical Center, in Sleep and Breathing, 2027.
+
+What's your one takeaway from this paper?</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=a8f632d4-b280-5622-8f4e-25f719757a04/rnordxx1.github.io/osa-paper-podcast/episodes/2026-12-08-Impact-of-Cardiometabolic-and-Psychiatric-Comorbidities-on.mp3" length="4834225" type="audio/mpeg"/>
+      <guid isPermaLink="false">osa-paper-podcast-fd2db3f4</guid>
+      <pubDate>Tue, 08 Dec 2026 05:44:05 -0500</pubDate>
+      <itunes:duration>0:13:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Ryan Nord, MD</itunes:author>
+      <link>https://doi.org/10.1007/s11325-026-03866-x</link>
+    </item>
     <item>
       <title>Irreversible Electroporation for Tonsillar Ablation in Adults</title>
       <itunes:title>Irreversible Electroporation for Tonsillar Ablation in Adults</itunes:title>
