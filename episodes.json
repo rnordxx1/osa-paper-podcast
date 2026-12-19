@@ -1,5 +1,22 @@
 [
  {
+  "id": "5517ac3b",
+  "date": "2026-12-19",
+  "title": "The Relationship Between Hypoglossal Nerve Stimulation Levels and Apnea Hypopnea Index Percent Reduction",
+  "authors": "Doan P, Durr ML, Chang JL.",
+  "journal": "The Laryngoscope",
+  "year": "2026",
+  "doi": "10.1002/lary.70813",
+  "pmid": "42638293",
+  "blurb": "A single-center retrospective study of Inspire hypoglossal nerve stimulation patients asked whether higher stimulation voltage goes with better control of obstructive sleep apnea. Patients whose apnea-hypopnea index fell by at least half ended at lower treatment voltages than those who did not, and a higher body mass index went with a smaller response. The authors suggest the voltage pattern likely reflects continued uptitration in patients with persistent symptoms. One practical take-home: a patient still climbing without benefit is a prompt for a full-night sleep study rather than more voltage.",
+  "audio": "https://op3.dev/e,pg=a8f632d4-b280-5622-8f4e-25f719757a04/rnordxx1.github.io/osa-paper-podcast/episodes/2026-12-19-The-Relationship-Between-Hypoglossal-Nerve-Stimulation-Levels.mp3",
+  "bytes": 4776443,
+  "duration": 794,
+  "minutes": 13,
+  "page": "https://rnordxx1.github.io/osa-paper-podcast/#ep-5517ac3b",
+  "guid": "osa-paper-podcast-5517ac3b"
+ },
+ {
   "id": "17dc3e2e",
   "date": "2026-12-18",
   "title": "Ultrasonographic Assessment of the Airway to Evaluate for Obstructive Sleep Apnea - A Systematic Review and Meta-Analysis",
