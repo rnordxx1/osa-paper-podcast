@@ -1,5 +1,22 @@
 [
  {
+  "id": "7794a814",
+  "date": "2026-12-20",
+  "title": "Translating Hypoglossal Nerve Stimulation Tongue Movement Into Functional Response During Drug-Induced Sleep Endoscopy - A Proof-of-Concept Study",
+  "authors": "Harkins TR, Seay EG, Thuler E, Dedhia RC.",
+  "journal": "Sleep and Breathing",
+  "year": "2026",
+  "doi": "10.1007/s11325-026-03665-4",
+  "pmid": "41920284",
+  "blurb": "A proof-of-concept study from the University of Pennsylvania tested a research platform that measures tongue motion, airway area, throat pressure and nasal airflow during drug-induced sleep endoscopy in four patients with hypoglossal nerve stimulators. Three of the four opened their airway with stimulation, but in one patient the tongue moved forward well while the airway barely opened, showing that visible tongue motion does not guarantee an open airway. For now, the platform remains a research tool, and the findings raise hypotheses rather than establish predictors of response.",
+  "audio": "https://op3.dev/e,pg=a8f632d4-b280-5622-8f4e-25f719757a04/rnordxx1.github.io/osa-paper-podcast/episodes/2026-12-20-Translating-Hypoglossal-Nerve-Stimulation-Tongue-Movement-Into.mp3",
+  "bytes": 4689485,
+  "duration": 780,
+  "minutes": 13,
+  "page": "https://rnordxx1.github.io/osa-paper-podcast/#ep-7794a814",
+  "guid": "osa-paper-podcast-7794a814"
+ },
+ {
   "id": "5517ac3b",
   "date": "2026-12-19",
   "title": "The Relationship Between Hypoglossal Nerve Stimulation Levels and Apnea Hypopnea Index Percent Reduction",
