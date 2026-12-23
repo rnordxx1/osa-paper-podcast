@@ -7,7 +7,7 @@
     <atom:link href="https://rnordxx1.github.io/osa-paper-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#169; 2026 Ryan Nord, MD</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 04:46:37 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 04:45:16 -0500</lastBuildDate>
     <description>Every day, one new paper on obstructive sleep apnea surgery: hypoglossal nerve stimulation, palate surgery including barbed reposition pharyngoplasty, tongue base, skeletal and nasal procedures, patient selection and comparators. Every episode summarizes the paper, walks through it as a teaching round, places it against a 440-paper evidence library, and ends with whether it should change practice.
 
 Episodes are written and narrated by an AI system working from the full text of each paper and the host's curated library of digests, under rules set by the host. They are reviewed for teaching, not for patient care. Nothing here is medical advice.
@@ -30,6 +30,56 @@ Produced by Ryan Nord, MD (VCU Health). Disclosures: consultant to AvivoMed; pre
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Oxygen Overshoot Burden of Central Sleep Apnea and Its Association With Cardiovascular Outcomes</title>
+      <itunes:title>Oxygen Overshoot Burden of Central Sleep Apnea and Its Association With Cardiovascular Outcomes</itunes:title>
+      <description>The take-home point: this is a paper to watch. It doesn't change who is offered surgery. It sharpens how we counsel patients with central events.
+
+Here's the headline one more time. People with central sleep apnea and high oxygen overshoot had about one and a half times the hazard of a major cardiovascular event, compared with people without sleep apnea. The proposed mechanism, again: after a central apnea, a strong ventilatory response can push saturation above baseline. That hyperoxia might drive oxidative stress. It remains a hypothesis this paper did not test.
+
+For a high-volume Inspire practice like Dr. Nord's, the decision this touches is candidacy when a sleep study shows central events. The paper supports treating central-predominant disease as a different problem. But don't map its definition onto the Inspire label. The paper used a central apnea index of five or more. The label exclusion applies when central and mixed apneas make up more than a quarter of the A-H-I. A patient can meet one without the other. When central apnea or heart failure is suspected, 2017 American Academy of Sleep Medicine guidance favors in-lab polysomnography over home testing in significant cardiorespiratory disease. In this paper, central hypopneas were never scored on the cohorts' home studies, which reinforces the point.
+
+In counseling, don't quote these hazard ratios to surgical candidates, and that includes the flat obstructive result. Keep hedging on cardiovascular benefit. There is no cardiovascular outcome trial of hypoglossal nerve stimulation, and the story remains unsettled.
+
+How far does this carry? The participants were older, mostly White community members with a median A-H-I near fourteen. So the obstructive result says little about a typical surgical candidate with moderate to severe disease. The central result rests on a small group, and the authors call for validation in women and in more diverse populations.
+
+Is overshoot worth recording in clinic? Not yet. It doesn't replace the A-H-I, the count of central events, or hypoxic burden. Do keep asking for oximetry measures on follow-up studies, like hypoxic burden and time below ninety percent, alongside the A-H-I.
+
+What would move this? Replication with central hypopneas scored. Group sizes with event counts. Oxidative stress biomarkers. A formal test that the effect differs by apnea type. Modern oximetry with measured skin pigmentation. And a trial showing that reducing overshoot changes events.
+
+The paper is Azarbarzin, McKane, Stone, Germany, Redline and Malhotra: "Oxygen overshoot burden of central sleep apnea and its association with cardiovascular outcomes," Journal of Clinical Sleep Medicine, 2026, volume twenty-two, article one fifty-three.
+
+What's your one takeaway from this paper?
+
+Paper: Azarbarzin A, McKane S, Stone KL, Germany R, Redline S, Malhotra A. Oxygen overshoot burden of central sleep apnea and its association with cardiovascular outcomes. *Journal of Clinical Sleep Medicine*. 2026;22:153. doi:10.1007/s44470-026-00161-0
+https://doi.org/10.1007/s44470-026-00161-0</description>
+      <content:encoded><![CDATA[<p>The take-home point: this is a paper to watch. It doesn&#x27;t change who is offered surgery. It sharpens how we counsel patients with central events.</p><p>Here&#x27;s the headline one more time. People with central sleep apnea and high oxygen overshoot had about one and a half times the hazard of a major cardiovascular event, compared with people without sleep apnea. The proposed mechanism, again: after a central apnea, a strong ventilatory response can push saturation above baseline. That hyperoxia might drive oxidative stress. It remains a hypothesis this paper did not test.</p><p>For a high-volume Inspire practice like Dr. Nord&#x27;s, the decision this touches is candidacy when a sleep study shows central events. The paper supports treating central-predominant disease as a different problem. But don&#x27;t map its definition onto the Inspire label. The paper used a central apnea index of five or more. The label exclusion applies when central and mixed apneas make up more than a quarter of the A-H-I. A patient can meet one without the other. When central apnea or heart failure is suspected, 2017 American Academy of Sleep Medicine guidance favors in-lab polysomnography over home testing in significant cardiorespiratory disease. In this paper, central hypopneas were never scored on the cohorts&#x27; home studies, which reinforces the point.</p><p>In counseling, don&#x27;t quote these hazard ratios to surgical candidates, and that includes the flat obstructive result. Keep hedging on cardiovascular benefit. There is no cardiovascular outcome trial of hypoglossal nerve stimulation, and the story remains unsettled.</p><p>How far does this carry? The participants were older, mostly White community members with a median A-H-I near fourteen. So the obstructive result says little about a typical surgical candidate with moderate to severe disease. The central result rests on a small group, and the authors call for validation in women and in more diverse populations.</p><p>Is overshoot worth recording in clinic? Not yet. It doesn&#x27;t replace the A-H-I, the count of central events, or hypoxic burden. Do keep asking for oximetry measures on follow-up studies, like hypoxic burden and time below ninety percent, alongside the A-H-I.</p><p>What would move this? Replication with central hypopneas scored. Group sizes with event counts. Oxidative stress biomarkers. A formal test that the effect differs by apnea type. Modern oximetry with measured skin pigmentation. And a trial showing that reducing overshoot changes events.</p><p>The paper is Azarbarzin, McKane, Stone, Germany, Redline and Malhotra: &quot;Oxygen overshoot burden of central sleep apnea and its association with cardiovascular outcomes,&quot; Journal of Clinical Sleep Medicine, 2026, volume twenty-two, article one fifty-three.</p><p>What&#x27;s your one takeaway from this paper?</p><p>Paper: Azarbarzin A, McKane S, Stone KL, Germany R, Redline S, Malhotra A. Oxygen overshoot burden of central sleep apnea and its association with cardiovascular outcomes. *Journal of Clinical Sleep Medicine*. 2026;22:153. doi:10.1007/s44470-026-00161-0
+https://doi.org/10.1007/s44470-026-00161-0</p>]]></content:encoded>
+      <itunes:summary>The take-home point: this is a paper to watch. It doesn't change who is offered surgery. It sharpens how we counsel patients with central events.
+
+Here's the headline one more time. People with central sleep apnea and high oxygen overshoot had about one and a half times the hazard of a major cardiovascular event, compared with people without sleep apnea. The proposed mechanism, again: after a central apnea, a strong ventilatory response can push saturation above baseline. That hyperoxia might drive oxidative stress. It remains a hypothesis this paper did not test.
+
+For a high-volume Inspire practice like Dr. Nord's, the decision this touches is candidacy when a sleep study shows central events. The paper supports treating central-predominant disease as a different problem. But don't map its definition onto the Inspire label. The paper used a central apnea index of five or more. The label exclusion applies when central and mixed apneas make up more than a quarter of the A-H-I. A patient can meet one without the other. When central apnea or heart failure is suspected, 2017 American Academy of Sleep Medicine guidance favors in-lab polysomnography over home testing in significant cardiorespiratory disease. In this paper, central hypopneas were never scored on the cohorts' home studies, which reinforces the point.
+
+In counseling, don't quote these hazard ratios to surgical candidates, and that includes the flat obstructive result. Keep hedging on cardiovascular benefit. There is no cardiovascular outcome trial of hypoglossal nerve stimulation, and the story remains unsettled.
+
+How far does this carry? The participants were older, mostly White community members with a median A-H-I near fourteen. So the obstructive result says little about a typical surgical candidate with moderate to severe disease. The central result rests on a small group, and the authors call for validation in women and in more diverse populations.
+
+Is overshoot worth recording in clinic? Not yet. It doesn't replace the A-H-I, the count of central events, or hypoxic burden. Do keep asking for oximetry measures on follow-up studies, like hypoxic burden and time below ninety percent, alongside the A-H-I.
+
+What would move this? Replication with central hypopneas scored. Group sizes with event counts. Oxidative stress biomarkers. A formal test that the effect differs by apnea type. Modern oximetry with measured skin pigmentation. And a trial showing that reducing overshoot changes events.
+
+The paper is Azarbarzin, McKane, Stone, Germany, Redline and Malhotra: "Oxygen overshoot burden of central sleep apnea and its association with cardiovascular outcomes," Journal of Clinical Sleep Medicine, 2026, volume twenty-two, article one fifty-three.
+
+What's your one takeaway from this paper?</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=a8f632d4-b280-5622-8f4e-25f719757a04/rnordxx1.github.io/osa-paper-podcast/episodes/2026-12-23-Oxygen-Overshoot-Burden-of-Central-Sleep-Apnea.mp3" length="5081237" type="audio/mpeg"/>
+      <guid isPermaLink="false">osa-paper-podcast-daff0632</guid>
+      <pubDate>Wed, 23 Dec 2026 05:44:58 -0500</pubDate>
+      <itunes:duration>0:14:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Ryan Nord, MD</itunes:author>
+      <link>https://doi.org/10.1007/s44470-026-00161-0</link>
+    </item>
     <item>
       <title>Physiological Characteristics of Central Versus Obstructive Sleep Apnea in Patients With Heart Failure</title>
       <itunes:title>Physiological Characteristics of Central Versus Obstructive Sleep Apnea in Patients With Heart Failure</itunes:title>
