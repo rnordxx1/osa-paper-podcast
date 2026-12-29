@@ -7,7 +7,7 @@
     <atom:link href="https://rnordxx1.github.io/osa-paper-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#169; 2026 Ryan Nord, MD</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 04:48:32 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:49:52 -0500</lastBuildDate>
     <description>Every day, one new paper on obstructive sleep apnea surgery: hypoglossal nerve stimulation, palate surgery including barbed reposition pharyngoplasty, tongue base, skeletal and nasal procedures, patient selection and comparators. Every episode summarizes the paper, walks through it as a teaching round, places it against a 440-paper evidence library, and ends with whether it should change practice.
 
 Episodes are written and narrated by an AI system working from the full text of each paper and the host's curated library of digests, under rules set by the host. They are reviewed for teaching, not for patient care. Nothing here is medical advice.
@@ -30,6 +30,56 @@ Produced by Ryan Nord, MD (VCU Health). Disclosures: consultant to AvivoMed; pre
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Continuous Positive Airway Pressure vs Palatal Surgery - Outcomes in Obstructive Sleep Apnea Treatment</title>
+      <itunes:title>Continuous Positive Airway Pressure vs Palatal Surgery - Outcomes in Obstructive Sleep Apnea Treatment</itunes:title>
+      <description>The take-home point is about counseling. When a patient who struggles with CPAP asks whether palate surgery will protect their heart and lungs, the honest answer is that we don't know yet. This paper adds a signal to test, not a promise to make.
+
+Give the headline plainly. In this database, CPAP-coded patients had nearly five times the odds of a later acute respiratory failure code: almost one in five, against one in twenty-two. Then say what the study could not see: disease severity, CPAP use, and which operation was done.
+
+It also adds to a pattern. The TriNetX comparisons of surgery against CPAP discussed today have each favored the surgical arm. That includes the twenty twenty-six study from Dr. Nord's group in OTO Open, comparing hypoglossal nerve stimulation with CPAP in two thousand two hundred ninety-two matched patients per arm. Hospitalization was about half as common after stimulation, fifteen point two percent against thirty percent. But when that study compared stimulation directly with UPPP, outcomes were largely similar. Its authors said a healthier surgery cohort may partly explain the result. Read the Tennessee group's study the same way.
+
+So this paper doesn't alter who is offered surgery, because candidacy depends on severity and anatomy, which it could not measure. For surgeons who perform barbed reposition pharyngoplasty, as Dr. Nord does, note that this bundle of classic UPPP, uvulectomy and palate modification contains none. It also carries poorly to older, heavier CPAP patients, because matching set most of them aside.
+
+The weight result is exploratory. Weight still belongs in the counseling conversation, but the gap between these groups is not a number to quote to patients as an effect of surgery. The authors themselves offer competing explanations, including early weight loss around surgery and unmeasured differences between the groups.
+
+One more counseling point: surgery and CPAP need not be either-or. The twenty sixteen review from Gillespie's group, in the journal ORL, pooled eleven studies of three hundred twenty-three patients. After upper airway surgery, the CPAP pressure needed fell by about one point four centimeters of water. In four studies, nightly use rose by about six-tenths of an hour. Most of those operations were palatal implants, not modern palate surgery.
+
+Confidence that the headline reflects a true treatment effect is low. What would move it is a prospective comparison with sleep studies before and after, CPAP download hours, a named operation, and adjudicated events.
+
+That was the Tennessee group's twenty twenty-six study comparing CPAP with palatal surgery.
+
+What's your one takeaway from this paper?
+
+Paper: Kadrie A, Laredo J, Thomson E, Gillespie MB. Continuous positive airway pressure vs palatal surgery: Outcomes in obstructive sleep apnea treatment. *American Journal of Otolaryngology–Head and Neck Medicine and Surgery*. 2026;47:104776. doi:10.1016/j.amjoto.2025.104776
+https://doi.org/10.1016/j.amjoto.2025.104776</description>
+      <content:encoded><![CDATA[<p>The take-home point is about counseling. When a patient who struggles with CPAP asks whether palate surgery will protect their heart and lungs, the honest answer is that we don&#x27;t know yet. This paper adds a signal to test, not a promise to make.</p><p>Give the headline plainly. In this database, CPAP-coded patients had nearly five times the odds of a later acute respiratory failure code: almost one in five, against one in twenty-two. Then say what the study could not see: disease severity, CPAP use, and which operation was done.</p><p>It also adds to a pattern. The TriNetX comparisons of surgery against CPAP discussed today have each favored the surgical arm. That includes the twenty twenty-six study from Dr. Nord&#x27;s group in OTO Open, comparing hypoglossal nerve stimulation with CPAP in two thousand two hundred ninety-two matched patients per arm. Hospitalization was about half as common after stimulation, fifteen point two percent against thirty percent. But when that study compared stimulation directly with UPPP, outcomes were largely similar. Its authors said a healthier surgery cohort may partly explain the result. Read the Tennessee group&#x27;s study the same way.</p><p>So this paper doesn&#x27;t alter who is offered surgery, because candidacy depends on severity and anatomy, which it could not measure. For surgeons who perform barbed reposition pharyngoplasty, as Dr. Nord does, note that this bundle of classic UPPP, uvulectomy and palate modification contains none. It also carries poorly to older, heavier CPAP patients, because matching set most of them aside.</p><p>The weight result is exploratory. Weight still belongs in the counseling conversation, but the gap between these groups is not a number to quote to patients as an effect of surgery. The authors themselves offer competing explanations, including early weight loss around surgery and unmeasured differences between the groups.</p><p>One more counseling point: surgery and CPAP need not be either-or. The twenty sixteen review from Gillespie&#x27;s group, in the journal ORL, pooled eleven studies of three hundred twenty-three patients. After upper airway surgery, the CPAP pressure needed fell by about one point four centimeters of water. In four studies, nightly use rose by about six-tenths of an hour. Most of those operations were palatal implants, not modern palate surgery.</p><p>Confidence that the headline reflects a true treatment effect is low. What would move it is a prospective comparison with sleep studies before and after, CPAP download hours, a named operation, and adjudicated events.</p><p>That was the Tennessee group&#x27;s twenty twenty-six study comparing CPAP with palatal surgery.</p><p>What&#x27;s your one takeaway from this paper?</p><p>Paper: Kadrie A, Laredo J, Thomson E, Gillespie MB. Continuous positive airway pressure vs palatal surgery: Outcomes in obstructive sleep apnea treatment. *American Journal of Otolaryngology–Head and Neck Medicine and Surgery*. 2026;47:104776. doi:10.1016/j.amjoto.2025.104776
+https://doi.org/10.1016/j.amjoto.2025.104776</p>]]></content:encoded>
+      <itunes:summary>The take-home point is about counseling. When a patient who struggles with CPAP asks whether palate surgery will protect their heart and lungs, the honest answer is that we don't know yet. This paper adds a signal to test, not a promise to make.
+
+Give the headline plainly. In this database, CPAP-coded patients had nearly five times the odds of a later acute respiratory failure code: almost one in five, against one in twenty-two. Then say what the study could not see: disease severity, CPAP use, and which operation was done.
+
+It also adds to a pattern. The TriNetX comparisons of surgery against CPAP discussed today have each favored the surgical arm. That includes the twenty twenty-six study from Dr. Nord's group in OTO Open, comparing hypoglossal nerve stimulation with CPAP in two thousand two hundred ninety-two matched patients per arm. Hospitalization was about half as common after stimulation, fifteen point two percent against thirty percent. But when that study compared stimulation directly with UPPP, outcomes were largely similar. Its authors said a healthier surgery cohort may partly explain the result. Read the Tennessee group's study the same way.
+
+So this paper doesn't alter who is offered surgery, because candidacy depends on severity and anatomy, which it could not measure. For surgeons who perform barbed reposition pharyngoplasty, as Dr. Nord does, note that this bundle of classic UPPP, uvulectomy and palate modification contains none. It also carries poorly to older, heavier CPAP patients, because matching set most of them aside.
+
+The weight result is exploratory. Weight still belongs in the counseling conversation, but the gap between these groups is not a number to quote to patients as an effect of surgery. The authors themselves offer competing explanations, including early weight loss around surgery and unmeasured differences between the groups.
+
+One more counseling point: surgery and CPAP need not be either-or. The twenty sixteen review from Gillespie's group, in the journal ORL, pooled eleven studies of three hundred twenty-three patients. After upper airway surgery, the CPAP pressure needed fell by about one point four centimeters of water. In four studies, nightly use rose by about six-tenths of an hour. Most of those operations were palatal implants, not modern palate surgery.
+
+Confidence that the headline reflects a true treatment effect is low. What would move it is a prospective comparison with sleep studies before and after, CPAP download hours, a named operation, and adjudicated events.
+
+That was the Tennessee group's twenty twenty-six study comparing CPAP with palatal surgery.
+
+What's your one takeaway from this paper?</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=a8f632d4-b280-5622-8f4e-25f719757a04/rnordxx1.github.io/osa-paper-podcast/episodes/2026-12-29-Continuous-Positive-Airway-Pressure-vs-Palatal-Surgery.mp3" length="4669148" type="audio/mpeg"/>
+      <guid isPermaLink="false">osa-paper-podcast-0bdcb848</guid>
+      <pubDate>Tue, 29 Dec 2026 05:49:32 -0500</pubDate>
+      <itunes:duration>0:12:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Ryan Nord, MD</itunes:author>
+      <link>https://doi.org/10.1016/j.amjoto.2025.104776</link>
+    </item>
     <item>
       <title>Which Surgical Procedure Is More Effective for Obstructive Sleep Apnea - CWICKs or Barbed Reposition Pharyngoplasty (BRP)</title>
       <itunes:title>Which Surgical Procedure Is More Effective for Obstructive Sleep Apnea - CWICKs or Barbed Reposition Pharyngoplasty (BRP)</itunes:title>
