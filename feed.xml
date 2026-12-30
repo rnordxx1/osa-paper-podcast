@@ -7,7 +7,7 @@
     <atom:link href="https://rnordxx1.github.io/osa-paper-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#169; 2026 Ryan Nord, MD</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 04:49:52 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:48:53 -0500</lastBuildDate>
     <description>Every day, one new paper on obstructive sleep apnea surgery: hypoglossal nerve stimulation, palate surgery including barbed reposition pharyngoplasty, tongue base, skeletal and nasal procedures, patient selection and comparators. Every episode summarizes the paper, walks through it as a teaching round, places it against a 440-paper evidence library, and ends with whether it should change practice.
 
 Episodes are written and narrated by an AI system working from the full text of each paper and the host's curated library of digests, under rules set by the host. They are reviewed for teaching, not for patient care. Nothing here is medical advice.
@@ -30,6 +30,60 @@ Produced by Ryan Nord, MD (VCU Health). Disclosures: consultant to AvivoMed; pre
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Perioperative Adverse Events in Patients With Obstructive Sleep Apnea Undergoing Ambulatory ENT Surgery - A Systematic Review and Meta-Analysis</title>
+      <itunes:title>Perioperative Adverse Events in Patients With Obstructive Sleep Apnea Undergoing Ambulatory ENT Surgery - A Systematic Review and Meta-Analysis</itunes:title>
+      <description>The take-home point: procedure type, not just the diagnosis of sleep apnea, should decide where a patient recovers. Once more, the headline. Pooled across very different operations, there were about ten adverse events for every hundred patients, mostly bleeding, pain and dehydration.
+
+That figure belongs in counseling, with its caveats. It's an average across nasal, palate, tongue-base and implant surgery, mostly from retrospective series, several of them more than fifteen years old. It isn't the rate for any single operation. And it isn't Inspire evidence: the review never names the stimulation platform or its generation. There are no published outcomes yet for Inspire V.
+
+For hypoglossal nerve stimulation, the early data support same-day discharge in selected patients. In a series from Suurna's group, about one in forty implant patients was admitted the same day: three of one hundred twenty-two. Two of those admissions were planned. Just one patient was readmitted within thirty days. When a stimulation candidate asks about early recovery, that's a fair number to share.
+
+For palate and multilevel surgery, the review points the other way. That's where admissions and emergency visits clustered. In Dr. Nord's practice, airway-surgery patients like these are kept for twenty-three-hour observation, which is not outpatient care. The review folds some admitted patients into its ambulatory denominators. So quote its admission rate carefully to colleagues who run true same-day pathways.
+
+The review also supports writing an admission rule down before surgery. One study found that age and American Society of Anesthesiologists physical status independently predicted admission. Much of the pooled same-day admission was for monitoring. The authors recommend structured discharge criteria and protocols for unplanned admissions.
+
+Then counsel patients about the first two weeks. In one series, the median first emergency visit came at seven days. Patients after palate surgery should know the risk window stays open after they leave the building.
+
+For barbed reposition pharyngoplasty, which Dr. Nord performs, the nearest figures here are the expansion sphincter pharyngoplasty rows. Treat them as an analogy only, and counsel from the barbed literature.
+
+How confident should you be? Moderately confident in the direction: palate and multilevel surgery bring more early returns than nasal surgery or stimulation implants. Not confident in any exact pooled number. What would move this? A study with a control group without sleep apnea, pooled rates for each procedure, and results by severity.
+
+Again, that's the review from Chung's group at the University Health Network in Toronto, in Sleep Medicine Reviews, twenty twenty-five.
+
+What's your one takeaway from this paper?
+
+Paper: Ceban F, Cui A, Saripella A, Park S, Hu F, Rajapakse N, Yan E, Englesakis M, Hutz MJ, Abdelmalak B, Chung F. Perioperative adverse events in patients with obstructive sleep apnea undergoing ambulatory ENT surgery: A systematic review and meta-analysis. *Sleep Medicine Reviews*. 2025;84:102194. doi:10.1016/j.smrv.2025.102194
+https://doi.org/10.1016/j.smrv.2025.102194</description>
+      <content:encoded><![CDATA[<p>The take-home point: procedure type, not just the diagnosis of sleep apnea, should decide where a patient recovers. Once more, the headline. Pooled across very different operations, there were about ten adverse events for every hundred patients, mostly bleeding, pain and dehydration.</p><p>That figure belongs in counseling, with its caveats. It&#x27;s an average across nasal, palate, tongue-base and implant surgery, mostly from retrospective series, several of them more than fifteen years old. It isn&#x27;t the rate for any single operation. And it isn&#x27;t Inspire evidence: the review never names the stimulation platform or its generation. There are no published outcomes yet for Inspire V.</p><p>For hypoglossal nerve stimulation, the early data support same-day discharge in selected patients. In a series from Suurna&#x27;s group, about one in forty implant patients was admitted the same day: three of one hundred twenty-two. Two of those admissions were planned. Just one patient was readmitted within thirty days. When a stimulation candidate asks about early recovery, that&#x27;s a fair number to share.</p><p>For palate and multilevel surgery, the review points the other way. That&#x27;s where admissions and emergency visits clustered. In Dr. Nord&#x27;s practice, airway-surgery patients like these are kept for twenty-three-hour observation, which is not outpatient care. The review folds some admitted patients into its ambulatory denominators. So quote its admission rate carefully to colleagues who run true same-day pathways.</p><p>The review also supports writing an admission rule down before surgery. One study found that age and American Society of Anesthesiologists physical status independently predicted admission. Much of the pooled same-day admission was for monitoring. The authors recommend structured discharge criteria and protocols for unplanned admissions.</p><p>Then counsel patients about the first two weeks. In one series, the median first emergency visit came at seven days. Patients after palate surgery should know the risk window stays open after they leave the building.</p><p>For barbed reposition pharyngoplasty, which Dr. Nord performs, the nearest figures here are the expansion sphincter pharyngoplasty rows. Treat them as an analogy only, and counsel from the barbed literature.</p><p>How confident should you be? Moderately confident in the direction: palate and multilevel surgery bring more early returns than nasal surgery or stimulation implants. Not confident in any exact pooled number. What would move this? A study with a control group without sleep apnea, pooled rates for each procedure, and results by severity.</p><p>Again, that&#x27;s the review from Chung&#x27;s group at the University Health Network in Toronto, in Sleep Medicine Reviews, twenty twenty-five.</p><p>What&#x27;s your one takeaway from this paper?</p><p>Paper: Ceban F, Cui A, Saripella A, Park S, Hu F, Rajapakse N, Yan E, Englesakis M, Hutz MJ, Abdelmalak B, Chung F. Perioperative adverse events in patients with obstructive sleep apnea undergoing ambulatory ENT surgery: A systematic review and meta-analysis. *Sleep Medicine Reviews*. 2025;84:102194. doi:10.1016/j.smrv.2025.102194
+https://doi.org/10.1016/j.smrv.2025.102194</p>]]></content:encoded>
+      <itunes:summary>The take-home point: procedure type, not just the diagnosis of sleep apnea, should decide where a patient recovers. Once more, the headline. Pooled across very different operations, there were about ten adverse events for every hundred patients, mostly bleeding, pain and dehydration.
+
+That figure belongs in counseling, with its caveats. It's an average across nasal, palate, tongue-base and implant surgery, mostly from retrospective series, several of them more than fifteen years old. It isn't the rate for any single operation. And it isn't Inspire evidence: the review never names the stimulation platform or its generation. There are no published outcomes yet for Inspire V.
+
+For hypoglossal nerve stimulation, the early data support same-day discharge in selected patients. In a series from Suurna's group, about one in forty implant patients was admitted the same day: three of one hundred twenty-two. Two of those admissions were planned. Just one patient was readmitted within thirty days. When a stimulation candidate asks about early recovery, that's a fair number to share.
+
+For palate and multilevel surgery, the review points the other way. That's where admissions and emergency visits clustered. In Dr. Nord's practice, airway-surgery patients like these are kept for twenty-three-hour observation, which is not outpatient care. The review folds some admitted patients into its ambulatory denominators. So quote its admission rate carefully to colleagues who run true same-day pathways.
+
+The review also supports writing an admission rule down before surgery. One study found that age and American Society of Anesthesiologists physical status independently predicted admission. Much of the pooled same-day admission was for monitoring. The authors recommend structured discharge criteria and protocols for unplanned admissions.
+
+Then counsel patients about the first two weeks. In one series, the median first emergency visit came at seven days. Patients after palate surgery should know the risk window stays open after they leave the building.
+
+For barbed reposition pharyngoplasty, which Dr. Nord performs, the nearest figures here are the expansion sphincter pharyngoplasty rows. Treat them as an analogy only, and counsel from the barbed literature.
+
+How confident should you be? Moderately confident in the direction: palate and multilevel surgery bring more early returns than nasal surgery or stimulation implants. Not confident in any exact pooled number. What would move this? A study with a control group without sleep apnea, pooled rates for each procedure, and results by severity.
+
+Again, that's the review from Chung's group at the University Health Network in Toronto, in Sleep Medicine Reviews, twenty twenty-five.
+
+What's your one takeaway from this paper?</itunes:summary>
+      <enclosure url="https://op3.dev/e,pg=a8f632d4-b280-5622-8f4e-25f719757a04/rnordxx1.github.io/osa-paper-podcast/episodes/2026-12-30-Perioperative-Adverse-Events-in-Patients-With-Obstructive.mp3" length="4997431" type="audio/mpeg"/>
+      <guid isPermaLink="false">osa-paper-podcast-1c6df5fd</guid>
+      <pubDate>Wed, 30 Dec 2026 05:48:36 -0500</pubDate>
+      <itunes:duration>0:13:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Ryan Nord, MD</itunes:author>
+      <link>https://doi.org/10.1016/j.smrv.2025.102194</link>
+    </item>
     <item>
       <title>Continuous Positive Airway Pressure vs Palatal Surgery - Outcomes in Obstructive Sleep Apnea Treatment</title>
       <itunes:title>Continuous Positive Airway Pressure vs Palatal Surgery - Outcomes in Obstructive Sleep Apnea Treatment</itunes:title>
